@@ -1,1 +1,2 @@
-new test file
+new test file2
+다른 내용으로 수정
